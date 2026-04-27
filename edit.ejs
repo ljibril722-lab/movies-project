@@ -1,0 +1,14 @@
+<h1>Edit Movie</h1>
+
+<% errors.forEach(e => { %>
+    <p style="color:red;"><%= e %></p>
+<% }) %>
+
+<form method="POST">
+    Name: <input name="name" value="<%= movie.name %>"><br>
+    Description: <input name="description" value="<%= movie.description %>"><br>
+    Year: <input name="year" value="<%= movie.year %>"><br>
+    Genres: <input name="genres" value="<%= movie.genres %>"><br>
+    Rating: <input name="rating" value="<%= movie.rating %>"><br>
+    <button>Update</button>
+</form>

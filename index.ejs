@@ -1,0 +1,13 @@
+<h1>All Movies</h1>
+
+<a href="/movies/new">Add Movie</a>
+
+<ul>
+    <% movies.forEach(movie => { %>
+        <li>
+            <a href="/movies/<%= movie._id %>">
+                <%= movie.name %>
+            </a>
+        </li>
+    <% }) %>
+</ul>

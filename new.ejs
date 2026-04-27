@@ -1,0 +1,14 @@
+<h1>Add Movie</h1>
+
+<% errors.forEach(e => { %>
+    <p style="color:red;"><%= e %></p>
+<% }) %>
+
+<form method="POST">
+    Name: <input name="name"><br>
+    Description: <input name="description"><br>
+    Year: <input name="year"><br>
+    Genres: <input name="genres"><br>
+    Rating: <input name="rating"><br>
+    <button>Add</button>
+</form>
